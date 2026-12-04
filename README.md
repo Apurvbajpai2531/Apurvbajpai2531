@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Apurv Bajpai</h1>
 
 <h3 align="center">
-Backend Developer | DevOps Enthusiast ☁️ | 1+ Years of IT Industry Experience
+Backend Developer | DevOps Enthusiast ☁️ | 1.5+ Years of IT Industry Experience
 </h3>
 
 <p align="center">
